@@ -7,6 +7,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/ege_obsh/',
     plugins: [
       react(),
       tailwindcss(),
@@ -14,31 +15,31 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
-          id: '/',
+          id: '/ege_obsh/',
           name: 'Обществознание: 30 минут — ЕГЭ-2027',
           short_name: 'Общество 30',
           description: 'Автономная подготовка к ЕГЭ по обществознанию 2027 года по кодификатору ФИПИ (1.1–5.20).',
           theme_color: '#1E3A5F',
           background_color: '#F8F9FB',
           display: 'standalone',
-          start_url: '/',
-          scope: '/',
+          start_url: '/ege_obsh',
+          scope: '/ege_obsh',
           lang: 'ru',
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: '/ege_obsh/pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: '/ege_obsh/pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: '/ege_obsh/pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
